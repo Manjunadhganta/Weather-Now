@@ -1,3 +1,9 @@
+## Screenshots
+
+### Home Page
+![Home Page](screenshots/home.png)
+
+
 # Weather Now
 
 **Weather Now** is a clean and minimal React application that allows users to quickly check current weather conditions for any city. The app is designed for outdoor enthusiasts who need fast, real-time weather information.
